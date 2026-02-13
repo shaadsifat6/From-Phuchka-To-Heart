@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Be My Valentine? 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Background Big Emojis -->
+    <div class="bg-element bg-1">💖</div>
+    <div class="bg-element bg-2">🌸</div>
+    <div class="bg-element bg-3">✨</div>
+
+    <div class="card">
+      <!-- 🐱 Cat Area -->
+      <div class="cat-container cat" id="cat">
+        <div class="heart-bubble">💖</div>
+        <div class="tear"></div>
+        <svg class="cat-svg" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+          <!-- Body -->
+          <ellipse cx="100" cy="140" rx="60" ry="40" fill="#fff" stroke="#eee" stroke-width="2" />
+          <!-- Head -->
+          <circle cx="100" cy="90" r="50" fill="#fff" stroke="#eee" stroke-width="2" />
+          <!-- Ears -->
+          <path d="M65 60 L50 20 L90 50 Z" fill="#fff" stroke="#eee" stroke-width="2" />
+          <path d="M135 60 L150 20 L110 50 Z" fill="#fff" stroke="#eee" stroke-width="2" />
+          <path d="M70 58 L60 30 L85 52 Z" fill="#ffccd5" />
+          <path d="M130 58 L140 30 L115 52 Z" fill="#ffccd5" />
+          <!-- Cheeks -->
+          <circle class="feature cheeks" cx="75" cy="95" r="5" fill="#ffaec9" opacity="0.6" />
+          <circle class="feature cheeks" cx="125" cy="95" r="5" fill="#ffaec9" opacity="0.6" />
+          <!-- Face Features Groups -->
+          <g class="feature eye-normal">
+            <circle cx="85" cy="85" r="4" fill="#333" />
+            <circle cx="115" cy="85" r="4" fill="#333" />
+          </g>
+          <g class="feature eye-happy">
+            <path d="M78 85 Q85 80 92 85" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" />
+            <path d="M108 85 Q115 80 122 85" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" />
+          </g>
+          <g class="feature eye-wide">
+            <circle cx="85" cy="85" r="6" fill="#333" />
+            <circle cx="115" cy="85" r="6" fill="#333" />
+            <circle cx="87" cy="83" r="2" fill="white" />
+            <circle cx="117" cy="83" r="2" fill="white" />
+          </g>
+          <path class="feature mouth-normal" d="M95 100 Q100 105 105 100" stroke="#333" stroke-width="2" fill="none" stroke-linecap="round" />
+          <circle class="feature mouth-open" cx="100" cy="103" r="4" fill="#333" />
+          <!-- Paws holding edge -->
+          <circle cx="70" cy="140" r="15" fill="#fff" stroke="#eee" />
+          <circle cx="130" cy="140" r="15" fill="#fff" stroke="#eee" />
+        </svg>
+      </div>
+
+      <!-- 📖 Step 1: Greeting -->
+<div class="step active" id="step1">
+  <h1>Hey You ❤️</h1>
+  <p>Our story really started the day you saw me while eating phuchka…<br>
+  I walked past without even knowing, and you decided to text me.</p>
+  <div class="btn-group">
+    <button class="btn btn-primary" onclick="nextStep(2)">Best decision ever 😌</button>
+  </div>
+</div>
+
+<!-- 💬 Step 2: First Talks -->
+<div class="step" id="step2">
+  <h1>The Beginning</h1>
+  <p>We somehow ended up talking nonstop for four whole months.<br>
+  From cracked jokes to late-night talks,<br>
+  you slowly became my favorite person.</p>
+  <div class="btn-group">
+    <button class="btn btn-primary" onclick="nextStep(3)">Keep going 💭</button>
+  </div>
+</div>
+
+<!-- 🌙 Step 3: First Love -->
+<div class="step" id="step3">
+  <h1>The First “I Love You”</h1>
+  <p>You even told me “I love you” first…<br>
+  and I replied with, “that’s nice.”<br>
+  (Still can’t believe you stayed after that 😭)</p>
+  <div class="btn-group">
+    <button class="btn btn-primary" onclick="nextStep(4)">Unbelievable 😂</button>
+  </div>
+</div>
+
+<!-- ⏳ Step 4: 4 Years Later -->
+<div class="step" id="step4">
+  <h1>4 Years Later</h1>
+  <p>And somehow, here we are.<br>
+  Still choosing each other,<br>
+  still laughing at the same stupid jokes,<br>
+  still… us.</p>
+  <div class="btn-group">
+    <button class="btn btn-primary" onclick="nextStep(5)">Aww 🥺</button>
+  </div>
+</div>
+
+<!-- 🥰 Step 5: Asking Properly -->
+<div class="step" id="step5">
+  <h1>So…</h1>
+  <p>Here I am, asking you properly this time…</p>
+  <div class="btn-group">
+    <button class="btn btn-primary" onclick="nextStep(6)">Ask me ❤️</button>
+  </div>
+</div>
+
+<!-- 🥺 Step 6: Build Up -->
+<div class="step" id="step6">
+  <h1>Valentine’s Question</h1>
+  <p>Not a random text. Not a joke.  
+  A real question from the heart.</p>
+  <div class="btn-group">
+    <button class="btn btn-primary" onclick="nextStep(7)">Yes, ask 😍</button>
+  </div>
+</div>
+
+<!-- ❓ Step 7: Question -->
+<div class="step" id="step7">
+  <h1>Will You Be My Valentine?</h1>
+  <p>🌹 February 14, 2026<br>
+  Even after 4 years… I still choose you.</p>
+  <div class="btn-group">
+    <button class="btn btn-primary" id="yesBtn" onclick="acceptLove()">YES! 🥰</button>
+    <button class="btn btn-secondary" id="noBtn">No...</button>
+  </div>
+</div>
+
+<!-- 🎉 Step 8: After Yes -->
+<div class="step" id="step8">
+  <h1 style="font-size: 3.5rem">I Knew It 😌❤️</h1>
+  <p>Thank you for that random text that changed everything.<br>
+  Thank you for choosing me for 4 years and counting.<br>
+  I choose you today, tomorrow,<br>
+  and every October 17 after this 🥹❤️</p>
+  <div class="btn-group">
+    <button class="btn btn-primary" onclick="location.reload()">Replay 💌</button>
+  </div>
+</div>
+
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
